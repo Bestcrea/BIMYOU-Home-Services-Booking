@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+        color: theme('colors.bimyon.ink');
+    }
+
+    /* Arabic: Tajawal ships 400/500/700 only, so map heavier weights to 700. */
+    [dir='rtl'] body {
+        font-family: 'Tajawal', 'Figtree', ui-sans-serif, system-ui, sans-serif;
+    }
+
+    [dir='rtl'] .font-semibold,
+    [dir='rtl'] .font-extrabold,
+    [dir='rtl'] .font-black {
+        font-weight: 700;
+    }
+
+    /* Letter-spacing breaks the joined Arabic letterforms. */
+    [dir='rtl'] body :not([dir='ltr']) {
+        letter-spacing: normal;
+    }
+
+    summary {
+        list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+        display: none;
+    }
+
+    /* Visible keyboard focus everywhere (buttons and fields add their own ring). */
+    :focus-visible {
+        outline: 2px solid theme('colors.imperial-blue');
+        outline-offset: 2px;
+    }
+
+    /* Dark surfaces (footer, floating bottom bar): a blue outline would vanish. */
+    footer :focus-visible,
+    .shadow-bar :focus-visible {
+        outline-color: theme('colors.bimyon.gold');
+    }
+}
+
+@layer components {
+    .btn {
+        @apply inline-flex items-center justify-center gap-2 rounded-[14px] px-5 py-3 text-sm font-bold leading-snug transition duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-bimyon-gold focus-visible:ring-offset-2 disabled:opacity-60;
+    }
+
+    .btn-sm {
+        @apply px-4 py-2.5;
+    }
+
+    .btn-lg {
+        @apply px-7 py-3.5 text-base;
+    }
+
+    .btn-gold {
+        @apply bg-bimyon-gold text-bimyon-ink shadow-sm hover:bg-bimyon-gold-dark;
+    }
+
+    .btn-primary {
+        @apply bg-imperial-blue text-white shadow-card hover:bg-bimyon-dark;
+    }
+
+    .btn-outline {
+        @apply border border-bimyon-line bg-white text-imperial-blue hover:border-imperial-blue;
+    }
+
+    .btn-outline-light {
+        @apply border border-white/40 text-white hover:bg-white/10;
+    }
+
+    .card {
+        @apply rounded-2xl border border-bimyon-line bg-white shadow-card;
+    }
+
+    .field {
+        @apply block w-full rounded-[14px] border border-bimyon-line bg-bimyon-soft px-4 py-3 text-sm text-bimyon-ink placeholder:text-bimyon-muted focus:border-imperial-blue focus:bg-white focus:outline-none focus:ring-2 focus:ring-imperial-blue/20;
+    }
+
+    .field-label {
+        @apply mb-1.5 block text-sm font-medium text-bimyon-ink;
+    }
+
+    .field-error {
+        @apply mt-1.5 text-sm text-red-600;
+    }
+
+    .chip {
+        @apply inline-flex items-center rounded-full bg-bimyon-gold-soft px-3 py-1 text-xs font-medium text-bimyon-gold-text;
+    }
+
+    .section-title {
+        @apply text-2xl font-bold leading-snug text-bimyon-ink md:text-3xl;
+    }
+}
+
+/* Respect the "reduce motion" operating-system setting. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .hover\:-translate-y-0\.5:hover {
+        transform: none;
+    }
+}

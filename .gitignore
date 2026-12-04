@@ -1,0 +1,76 @@
+# ---- Secrets / credentials (never commit) ----
+.env
+.env.*
+!.env.example
+!.env.production.example
+!.env.staging.example
+server.env
+**/key.properties
+*.jks
+*.keystore
+*.p12
+*.p8
+*.pem
+CLE-A-CONSERVER*
+**/env/production.json
+**/env/staging.json
+**/env/development.json
+**/google-services.json
+**/GoogleService-Info.plist
+auth.json
+*.sqlite
+*.sql
+
+# ---- Server operations scripts (contain the production SSH target) ----
+scripts/create_admin.sh
+scripts/reset_admin_password.sh
+scripts/set_mail_password.sh
+scripts/set_service_fee_10.sh
+scripts/deploy_*.sh
+scripts/test_mail*.sh
+scripts/check_pro_api.sh
+
+# ---- Build outputs, archives, binaries ----
+*.aab
+*.apk
+*.zip
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/Pods/
+**/node_modules/
+**/vendor/
+/apk/
+test-results.txt
+zifKKrzD
+**/storage/logs/*
+*.log
+
+# ---- Local / scratch folders and tool state ----
+.kilo/
+_incoming/
+_to_delete/
+**/_to_delete/
+Claude outputs/
+.DS_Store
+**/.idea/
+**/*.iml
+.flutter-plugins-dependencies*
+**/.flutter-plugins-dependencies*
+**/.flutter-plugins
+**/.packages
+*.symbols
+
+# ---- User-uploaded / private data and runtime files ----
+**/storage/app/*
+!**/storage/app/.gitignore
+**/storage/framework/views/*
+**/storage/framework/testing/
+**/storage/framework/cache/*
+**/storage/framework/sessions/*
+!**/storage/framework/**/.gitignore
+**/public/storage
+*.blade.php.new
+**/ios/Flutter/Generated *.xcconfig
+**/ios/Flutter/flutter_export_environment *.sh
+publish_to_github.sh

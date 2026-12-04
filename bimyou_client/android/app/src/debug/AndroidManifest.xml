@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Debug only: allow http://127.0.0.1 for local Laravel API -->
+    <application android:usesCleartextTraffic="true" />
+</manifest>

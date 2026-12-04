@@ -1,0 +1,9 @@
+{
+  "API_BASE_URL": "https://bimyou.ma/api/v1",
+  "PRIVACY_POLICY_URL": "https://bimyou.ma/privacy",
+  "TERMS_URL": "https://bimyou.ma/terms",
+  "SUPPORT_EMAIL": "contact@bimyou.ma",
+  "SUPPORT_URL": "",
+  "CURRENCY": "MAD",
+  "BUNDLED_FONTS": "true"
+}

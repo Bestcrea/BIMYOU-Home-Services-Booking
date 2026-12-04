@@ -1,0 +1,9 @@
+{
+  "API_BASE_URL": "http://10.0.2.2:8000/api/v1",
+  "PRIVACY_POLICY_URL": "https://YOUR-SITE/privacy",
+  "TERMS_URL": "https://YOUR-SITE/terms",
+  "SUPPORT_EMAIL": "SUPPORT-ADDRESS",
+  "SUPPORT_URL": "",
+  "CURRENCY": "MAD",
+  "BUNDLED_FONTS": "false"
+}

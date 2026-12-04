@@ -1,0 +1,11 @@
+# Used by tool/generate_branding.sh once branding/app_icon.png exists.
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "branding/app_icon.png"
+  # Optional adaptive icon (Android 8+). Remove the two lines below if you do
+  # not provide branding/app_icon_foreground.png.
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "branding/app_icon_foreground.png"
+  remove_alpha_ios: true
+  min_sdk_android: 21

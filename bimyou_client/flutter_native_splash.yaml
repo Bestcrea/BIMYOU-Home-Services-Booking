@@ -1,0 +1,8 @@
+# Used by tool/generate_branding.sh once branding/splash_logo.png exists.
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: branding/splash_logo.png
+  android_12:
+    color: "#FFFFFF"
+    image: branding/splash_logo.png
+  fullscreen: false

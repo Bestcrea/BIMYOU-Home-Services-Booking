@@ -1,0 +1,9 @@
+{
+  "API_BASE_URL": "https://STAGING-API-HOST/api/v1",
+  "PRIVACY_POLICY_URL": "https://YOUR-SITE/privacy",
+  "TERMS_URL": "https://YOUR-SITE/terms",
+  "SUPPORT_EMAIL": "SUPPORT-ADDRESS",
+  "SUPPORT_URL": "",
+  "CURRENCY": "EUR",
+  "BUNDLED_FONTS": "true"
+}
